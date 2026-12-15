@@ -406,7 +406,7 @@ if page == "🏠 Home":
     st.write("")
     m1, m2, m3, m4, m5, m6 = st.columns(6)
     metrics = [("06","Featured projects"), ("Python", "Core language"), ("Power BI", "Dashboarding"), ("ML", "Model Building"), ("SQL", "Database querying"), ("GenAI", "Learning Focus")]
-    for col, (value, label) in zip([m1, m2, m3, m4], metrics):
+    for col, (value, label) in zip([m1, m2, m3, m4, m5, m6], metrics):
         with col:
             st.markdown(
                 f'<div class="metric-box"><div class="metric-number">{value}</div>'
