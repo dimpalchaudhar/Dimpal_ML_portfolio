@@ -405,7 +405,7 @@ if page == "🏠 Home":
 
     st.write("")
     m1, m2, m3, m4 = st.columns(4)
-    metrics = [("05","Featured projects"), ("Python", "Core language"), ("Power BI", "Dashboarding"), ("ML", "Learning focus")]
+    metrics = [("06","Featured projects"), ("Python", "Core language"), ("Power BI", "Dashboarding"), ("ML", "Learning focus")]
     for col, (value, label) in zip([m1, m2, m3, m4], metrics):
         with col:
             st.markdown(
@@ -597,6 +597,17 @@ elif page == "📁 Projects":
              "It uses SQL queries, joins, aggregations, and business analysis to identify booking trends, guest behavior, hotel performance, and operational issues."],
             github_url = "https://github.com/dimpalchaudhar/Hotel_Reservation_Analaysis",
         )
+    with p6:
+        project_card(
+            6, "Retail Store Inventory Stock Performance Dashboard", "POWER BI",
+            "A Power BI project analyzing retail inventory, stock levels, product availability and sales performance to identify stock shortages and inventory trends.",
+            ["Power BI", "DAX", "Power Query", "Excel", "Data Visualization"],
+            ["Cleaned and transformed inventory data using Power Query. Analyzed stock levels and product availability.",
+            "Identified low-stock products and inventory performance trends.Created interactive dashboards and KPIs for inventory monitoring."],
+            github_url="https://github.com/dimpalchaudhar/Retail-Store-Inverntory-Stock-Performance-Dashboard",
+        )
+
+
 # ---------------------------------------------------------
 # EDUCATION
 # ---------------------------------------------------------
